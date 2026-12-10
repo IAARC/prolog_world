@@ -1,11 +1,3 @@
-% Pruebas públicas del Proyecto 2 (CI-3661, Sep–Dic 2026).
-%
-% Uso: copia este archivo y la carpeta mazos/ del material a la raíz de su
-% repositorio (junto a mundo_chiquito.pl) y ejecuta:
-%     swipl -g run_tests -t halt pruebas_proyecto2.pl
-%
-% Que pasen todas NO garantiza la nota: hay pruebas privadas y se evalúan
-% el diseño y las decisiones.
 :- encoding(utf8).
 :- consult(mundo_chiquito).
 :- use_module(library(plunit)).

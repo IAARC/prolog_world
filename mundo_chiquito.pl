@@ -14,6 +14,6 @@
 :- ensure_loaded('src/nucleo').
 
 % Próximas fases:
-% :- ensure_loaded('src/busqueda').
+:- ensure_loaded('src/busqueda').
 % :- ensure_loaded('src/validacion').
 % :- ensure_loaded('src/consultas').

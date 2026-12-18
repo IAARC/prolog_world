@@ -82,7 +82,7 @@ leer_consulta(Texto, Consulta) :-
 % tokens(+Texto, -Tokens): lista de números y átomos en minúscula.
 tokens(Texto, Tokens) :-
     string_lower(Texto, Minus),
-    split_string(Minus, " \t\n", " \t\n", Partes0),
+    split_string(Minus, " \t\n\r", " \t\n\r", Partes0),
     exclude(==(""), Partes0, Partes),
     maplist(token, Partes, Tokens).
 
